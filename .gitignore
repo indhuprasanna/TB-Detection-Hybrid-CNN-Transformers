@@ -1,0 +1,16 @@
+tb_env/
+__pycache__/
+.ipynb_checkpoints/
+
+*.h5
+*.keras
+
+*.pyc
+*.pyo
+
+.DS_Store
+
+*.csv
+*.tmp
+
+TB_Chest_Radiography_Database/
