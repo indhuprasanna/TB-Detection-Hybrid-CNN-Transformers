@@ -153,9 +153,9 @@ The hybrid architecture effectively combines the strengths of CNNs and Transform
 ---
 
 ## Authors
-**Kanakadandi Vidya Sai Prasanna**
-**Kadiri Lalasa**
-**Jahnavi Gummadi**
+**Kanakadandi Vidya Sai Prasanna**, 
+**Kadiri Lalasa**, 
+**Jahnavi Gummadi**.
 Bachelor of Engineering (Computer Science and Engineering)
 
 ---
